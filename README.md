@@ -160,10 +160,10 @@ All experiments were conducted on the **SMS Spam Collection** dataset (5,572 mes
 
 | Model | Accuracy | Precision | Recall | F1-Score | Accuracy Loss |
 |---|---|---|---|---|---|
-| **Naive Bayes** | 93.14% | 69.73% | 86.35% | 0.7715 | **0%** ✅ |
-| **Logistic Regression** | 91.35% | 62.12% | 90.90% | 0.7380 | **0%** ✅ |
-| **SVM (Linear)** | 91.06% | 61.31% | 90.36% | 0.7305 | **0%** ✅ |
-| **KNN (k=5)** | 89.09% | 55.95% | 87.55% | 0.6827 | **0%** ✅ |
+| **Naive Bayes** | 93.10% | 0.697 | 0.863 | 0.772 | **0%** ✅ |
+| **Logistic Regression** | 91.30% | 0.621 | 0.909 | 0.738 | **0%** ✅ |
+| **SVM** | 91.10% | 0.613 | 0.904 | 0.731 | **0%** ✅ |
+| **KNN ** | 89.10% | 0.559 | 0.876 | 0.683 | **0%** ✅ |
 
 > **Key Finding**: Encrypted classification produces **identical** results to plaintext classification across all four models and all 5,572 test messages. This confirms that the BFV parameter selection (N=8192, 20-bit plaintext modulus) provides sufficient noise budget for the computation pipeline without any loss of accuracy.
 
