@@ -1,0 +1,5 @@
+                        Model  Accuracy  Precision   Recall       F1   TN  FP  FN  TP
+        Encrypted Naive Bayes  0.931443   0.697297 0.863454 0.771531 4545 280 102 645
+Encrypted Logistic Regression  0.913496   0.621226 0.908969 0.738043 4411 414  68 679
+                Encrypted SVM  0.910625   0.613079 0.903614 0.730519 4399 426  72 675
+                Encrypted KNN  0.890883   0.559453 0.875502 0.682672 4310 515  93 654
